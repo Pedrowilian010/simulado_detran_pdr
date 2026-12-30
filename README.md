@@ -63,5 +63,5 @@ No Android Studio: **Run ▶** testa no celular; **Build > Generate Signed App B
 
 - Guarde a chave de assinatura (`.jks`) e a senha em lugar seguro, fora do git.
 - A cada nova versão, aumente `versionCode` em `android/app/build.gradle`.
-- O `appId` (`br.com.simuladocnh.app`) não pode mudar depois do primeiro envio.
+- O `appId` (`br.com.simuladocnhdf.app`) não pode mudar depois do primeiro envio.
 - `loja/icone-512.png` é o ícone da ficha da loja.

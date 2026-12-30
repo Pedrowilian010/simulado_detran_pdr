@@ -1,4 +1,4 @@
-package br.com.simuladocnh.app;
+package br.com.simuladocnhdf.app;
 
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;
