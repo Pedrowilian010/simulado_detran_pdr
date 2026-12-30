@@ -9,81 +9,6 @@
 </head>
 <body>
 
-  <!-- ===================== LOGIN ===================== -->
-  <div id="login" class="login" hidden>
-    <div class="login-arte">
-      <div class="login-arte-txt">
-        <span class="selo-hero">Prova teórica da CNH</span>
-        <h2>Treine como na prova de verdade</h2>
-        <ul>
-          <li>Simulados de 30 questões com cronômetro de 1h30</li>
-          <li>Placas e sinalização com imagens</li>
-          <li>Histórico para acompanhar sua evolução</li>
-        </ul>
-      </div>
-      <div class="login-cena" data-cena></div>
-    </div>
-
-    <div class="login-lado">
-      <div class="login-card">
-        <div class="login-topo">
-          <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
-            <polygon points="21,4 43,4 60,21 60,43 43,60 21,60 4,43 4,21" fill="#dc2626" stroke="#fff" stroke-width="3"/>
-            <text x="32" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="15" fill="#fff">PARE</text>
-          </svg>
-          <h2>Bem-vindo(a)</h2>
-          <p class="muted">Entre para salvar o seu histórico de resultados</p>
-        </div>
-
-        <div class="login-abas">
-          <button id="lg-tab-entrar" class="tab ativo" type="button">Entrar</button>
-          <button id="lg-tab-criar" class="tab" type="button">Criar conta</button>
-        </div>
-
-        <form id="form-entrar" novalidate>
-          <label>CPF
-            <input id="e-cpf" inputmode="numeric" autocomplete="username" placeholder="000.000.000-00" maxlength="14">
-          </label>
-          <label>Senha
-            <span class="campo-senha">
-              <input id="e-senha" type="password" autocomplete="current-password" placeholder="Sua senha">
-              <button type="button" class="ver" data-alvo="e-senha">Mostrar</button>
-            </span>
-          </label>
-          <label class="check"><input id="e-lembrar" type="checkbox" checked> Manter conectado neste navegador</label>
-          <p id="e-erro" class="erro" role="alert" hidden></p>
-          <button class="btn primario grande cheio" type="submit">Entrar</button>
-          <button id="btn-esqueci" class="link" type="button">Esqueci minha senha</button>
-        </form>
-
-        <form id="form-criar" novalidate hidden>
-          <label>Nome
-            <input id="c-nome" autocomplete="name" placeholder="Seu nome">
-          </label>
-          <label>CPF
-            <input id="c-cpf" inputmode="numeric" autocomplete="off" placeholder="000.000.000-00" maxlength="14">
-          </label>
-          <label>Senha
-            <span class="campo-senha">
-              <input id="c-senha" type="password" autocomplete="new-password" placeholder="Mínimo de 6 caracteres">
-              <button type="button" class="ver" data-alvo="c-senha">Mostrar</button>
-            </span>
-          </label>
-          <label>Confirmar senha
-            <input id="c-senha2" type="password" autocomplete="new-password" placeholder="Repita a senha">
-          </label>
-          <p id="c-erro" class="erro" role="alert" hidden></p>
-          <button class="btn primario grande cheio" type="submit">Criar conta</button>
-        </form>
-
-        <p class="aviso">
-          As contas ficam salvas somente neste navegador, neste computador. Nada é enviado para a internet,
-          e a senha é guardada de forma criptografada. Use uma senha que você não usa em outros lugares.
-        </p>
-      </div>
-    </div>
-  </div>
-
   <!-- ===================== TOPO ===================== -->
   <header class="topbar">
     <div class="topbar-in">
@@ -96,11 +21,6 @@
       </div>
       <div class="topbar-dir">
         <span id="cronometro" class="cronometro" hidden></span>
-        <div id="usuario" class="usuario" hidden>
-          <span id="avatar" class="avatar" aria-hidden="true"></span>
-          <span id="nome-usuario"></span>
-          <button id="btn-sair" class="btn sm" type="button">Sair</button>
-        </div>
       </div>
     </div>
     <nav class="abas" aria-label="Seções">
@@ -164,7 +84,7 @@
             </div>
             <div class="cnh-dados">
               <small>Candidato(a)</small>
-              <b id="cnh-nome">—</b>
+              <b>Você</b>
               <small>Categoria desejada</small>
               <div class="cnh-cats"><span>A</span><span class="on">B</span><span>C</span><span>D</span><span>E</span></div>
             </div>
@@ -240,7 +160,6 @@
   </footer>
 
   <script src="cena.js"></script>
-  <script src="auth.js"></script>
   <script src="questoes.js"></script>
   <script src="app.js"></script>
 </body>

@@ -14,8 +14,8 @@ Abra o `index.html` no navegador (dois cliques, ou `start index.html` no termina
 - Simulado de 30 questões sorteadas, com alternativas embaralhadas e cronômetro de 1h30 (aprovação com 21 acertos)
 - Banco com 320 questões, 70 delas com imagem (placas, marcas no pavimento, semáforos, painel)
 - Modo estudo, com filtro por categoria e busca
-- Login por CPF e senha (as contas ficam só no navegador, com a senha em hash PBKDF2)
-- Histórico de resultados por CPF, gráfico de evolução, desempenho por categoria e backup em arquivo
+- Sem login e sem servidor: o histórico fica no `localStorage` do aparelho
+- Histórico de resultados, gráfico de evolução, desempenho por categoria e backup em arquivo
 
 ## Estrutura
 
@@ -23,7 +23,6 @@ Abra o `index.html` no navegador (dois cliques, ou `start index.html` no termina
 |---|---|
 | `index.html`, `style.css` | Páginas e visual |
 | `app.js` | Simulado, estudo e resultados |
-| `auth.js` | Login e cadastro |
 | `cena.js` | Cena de trânsito animada |
 | `questoes.json` | **Fonte** do banco de questões |
 | `questoes.js` | Gerado a partir do JSON (o navegador não lê o `.json` direto ao abrir o arquivo) |
@@ -38,12 +37,12 @@ Depois de alterar o `questoes.json`, rode:
 node gerar.js
 ```
 
-e atualize a página.6
+e atualize a página.
 
 ## Limitações
 
-Não existe servidor: contas e resultados ficam no `localStorage` do navegador. Isso serve para separar o histórico
-de cada pessoa no mesmo computador, mas **não é segurança de verdade**. Para login confiável e dados entre
-dispositivos, seria preciso um backend com banco de dados.
+Não existe servidor: os resultados ficam no `localStorage` do aparelho e somem se o usuário limpar os dados do
+navegador ou do app. Por isso há exportação e importação de backup na aba Resultados. Nada é enviado para a internet
+e nenhum dado pessoal é coletado.
 
 As respostas das questões foram escritas de memória e devem ser conferidas no CTB e no manual do Detran do seu estado.

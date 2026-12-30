@@ -103,12 +103,37 @@ function iniciarTimer() {
 }
 
 /* ---------- histórico de resultados ---------- */
-// Cada CPF tem o seu próprio histórico (a chave inclui o CPF de quem está logado).
+// O histórico fica no armazenamento local do aparelho (localStorage), sem servidor.
+const CHAVE_HIST = "simulado-detran-historico";
+
 function lerHistorico() {
-  try { return JSON.parse(localStorage.getItem(Auth.chaveHistorico())) || []; } catch { return []; }
+  try { return JSON.parse(localStorage.getItem(CHAVE_HIST)) || []; } catch { return []; }
 }
 function gravarHistorico(lista) {
-  try { localStorage.setItem(Auth.chaveHistorico(), JSON.stringify(lista)); } catch { /* sem armazenamento */ }
+  try { localStorage.setItem(CHAVE_HIST, JSON.stringify(lista)); } catch { /* sem armazenamento */ }
+}
+
+// Versões antigas tinham login por CPF e guardavam um histórico por conta.
+// Junta tudo no histórico único e apaga as contas (CPF e hash de senha), que não são mais usadas.
+function migrarDadosAntigos() {
+  try {
+    const porData = new Map(lerHistorico().map((r) => [r.data, r]));
+    const chaves = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith(CHAVE_HIST + ":")) chaves.push(k);
+    }
+    chaves.forEach((k) => {
+      try { (JSON.parse(localStorage.getItem(k)) || []).forEach((r) => porData.set(r.data, r)); } catch { /* ignora */ }
+    });
+    if (chaves.length) {
+      gravarHistorico([...porData.values()].sort((a, b) => b.data - a.data));
+      chaves.forEach((k) => localStorage.removeItem(k));
+    }
+    localStorage.removeItem("simulado-detran-usuarios");
+    localStorage.removeItem("simulado-detran-sessao");
+    sessionStorage.removeItem("simulado-detran-sessao");
+  } catch { /* sem armazenamento */ }
 }
 
 const DICAS = [
@@ -138,7 +163,6 @@ function renderInicio() {
   mostrarDica(false);
 
   const hist = lerHistorico();
-  $("cnh-nome").textContent = Auth.nome() || "—";
   $("cnh-provas").textContent = hist.length;
   $("cnh-aprov").textContent = hist.filter((r) => r.aprovado).length;
   $("cnh-melhor").textContent = hist.length ? Math.max(...hist.map((r) => r.acertos)) + "/" + hist[0].total : "—";
@@ -306,7 +330,7 @@ function blocoBackup() {
   const card = el("div", "card");
   card.append(
     el("div", "enunciado", "Guardar seus resultados"),
-    el("p", "muted", "Os resultados ficam salvos neste navegador. Se limpar os dados dele ou trocar de computador, eles somem. Exporte um arquivo de backup de vez em quando.")
+    el("p", "muted", "Os resultados ficam salvos neste aparelho, sem enviar nada para a internet. Se você limpar os dados do navegador ou do app, ou trocar de aparelho, eles somem. Exporte um arquivo de backup de vez em quando.")
   );
   const linha = el("div", "hero-botoes");
 
@@ -574,5 +598,5 @@ function iniciarApp() {
   mostrarAba("inicio");
 }
 
-// A tela de login vem primeiro; o app só carrega depois de entrar.
-Auth.exigirLogin(iniciarApp);
+migrarDadosAntigos();
+iniciarApp();
