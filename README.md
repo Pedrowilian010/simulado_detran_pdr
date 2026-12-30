@@ -11,7 +11,7 @@ Abra o `index.html` no navegador (dois cliques, ou `start index.html` no termina
 
 ## O que tem
 
-- Simulado de 30 questões sorteadas, com alternativas embaralhadas e cronômetro de 1h30 (aprovação com 21 acertos)
+- Simulado de 30 questões sorteadas, com alternativas embaralhadas e cronômetro de 1 hora (aprovação com 20 acertos)
 - Banco com 320 questões, 70 delas com imagem (placas, marcas no pavimento, semáforos, painel)
 - Modo estudo, com filtro por categoria e busca
 - Sem login e sem servidor: o histórico fica no `localStorage` do aparelho

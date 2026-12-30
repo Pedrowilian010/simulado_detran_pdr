@@ -1,6 +1,7 @@
 const LETRAS = ["A", "B", "C", "D"];
 const TOTAL_PROVA = 30;
-const MIN_ACERTOS = 21;
+const MIN_ACERTOS = 20; // Resolução Contran 1.020/2025
+const CORTE = (MIN_ACERTOS / TOTAL_PROVA) * 100; // nota mínima em %
 
 const $ = (id) => document.getElementById(id);
 
@@ -70,8 +71,8 @@ $("tab-lista").onclick = () => mostrarAba("lista");
 $("tab-simulado").onclick = () => mostrarAba("simulado");
 $("tab-historico").onclick = () => mostrarAba("historico");
 
-/* ---------- cronômetro (1h30) ---------- */
-const DURACAO = 90 * 60; // segundos
+/* ---------- cronômetro (1 hora) ---------- */
+const DURACAO = 60 * 60; // segundos
 let timer = null;
 
 function fmt(s) {
@@ -272,9 +273,9 @@ function blocoEvolucao(lista) {
     t.textContent = p + "%";
     g.append(t);
   });
-  g.append(svg("line", { x1: E, x2: W - D, y1: y(70), y2: y(70), "stroke-dasharray": "5 4" }, { stroke: "var(--ok-borda)" }));
-  const lm = svg("text", { x: W - D, y: y(70) + 15, "text-anchor": "end", "font-size": 11 }, { fill: "var(--ok-borda)" });
-  lm.textContent = "mínimo para passar (70%)";
+  g.append(svg("line", { x1: E, x2: W - D, y1: y(CORTE), y2: y(CORTE), "stroke-dasharray": "5 4" }, { stroke: "var(--ok-borda)" }));
+  const lm = svg("text", { x: W - D, y: y(CORTE) + 15, "text-anchor": "end", "font-size": 11 }, { fill: "var(--ok-borda)" });
+  lm.textContent = "mínimo para passar (" + MIN_ACERTOS + " de " + TOTAL_PROVA + ")";
   g.append(lm);
 
   g.append(svg("polyline", {
@@ -323,7 +324,7 @@ function blocoCategorias(lista) {
     const barra = el("div", "barra");
     const fill = el("div");
     fill.style.width = p + "%";
-    fill.style.background = p >= 70 ? "var(--ok-borda)" : "var(--erro-borda)";
+    fill.style.background = p >= CORTE ? "var(--ok-borda)" : "var(--erro-borda)";
     barra.append(fill);
     card.append(linha, barra);
   });
@@ -589,7 +590,7 @@ function renderResultado() {
   pararTimer();
   const { itens } = estado;
   const acertos = itens.filter((i) => i.marcada === i.correta).length;
-  const aprovado = acertos >= Math.ceil(itens.length * 0.7);
+  const aprovado = acertos >= MIN_ACERTOS;
   const segundos = Math.round(DURACAO - Math.max(0, estado.fim - Date.now()) / 1000);
 
   if (!estado.salvo) {

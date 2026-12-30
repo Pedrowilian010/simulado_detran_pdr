@@ -3052,12 +3052,12 @@
     "enunciado": "Circular com o licenciamento anual vencido sujeita o condutor a:",
     "alternativas": [
       "Apenas orientação verbal",
-      "Multa, sendo o veículo retido até a regularização",
+      "Multa, sendo o veículo removido até a regularização",
       "Nada, se o IPVA estiver em dia",
       "Somente perda de pontos leves"
     ],
     "correta": 1,
-    "explicacao": "Art. 230, V, do CTB: conduzir veículo não licenciado é infração gravíssima, com multa e medida administrativa sobre o veículo até a regularização."
+    "explicacao": "Art. 230, V, do CTB: conduzir veículo não licenciado é infração gravíssima, com multa e remoção do veículo como medida administrativa."
   },
   {
     "id": 231,

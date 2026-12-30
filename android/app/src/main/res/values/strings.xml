@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Simulado Detran</string>
-    <string name="title_activity_main">Simulado Detran</string>
+    <string name="app_name">Simulado CNH DF</string>
+    <string name="title_activity_main">Simulado CNH DF</string>
     <string name="package_name">br.com.simuladocnh.app</string>
     <string name="custom_url_scheme">br.com.simuladocnh.app</string>
 </resources>
