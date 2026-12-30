@@ -90,7 +90,8 @@ h3 { margin: 28px 0 12px; font-size: 1.15rem; }
 }
 
 main { padding-top: 20px; padding-bottom: 24px; }
-.rodape { padding-top: 8px; padding-bottom: 28px; font-size: .78rem; color: var(--muted); text-align: center; }
+.topbar { padding-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px)); }
+.rodape { padding-top: 8px; padding-bottom: calc(28px + var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px))); font-size: .78rem; color: var(--muted); text-align: center; }
 
 /* ---------- botões ---------- */
 .btn {

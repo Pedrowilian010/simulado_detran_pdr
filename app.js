@@ -89,6 +89,7 @@ function iniciarTimer() {
   const c = $("cronometro");
   c.hidden = false;
   const tick = () => {
+    if (document.hidden) return; // pausado
     const resta = Math.max(0, Math.round((estado.fim - Date.now()) / 1000));
     c.textContent = "⏱ " + fmt(resta);
     c.classList.toggle("alerta", resta <= 300);
@@ -96,10 +97,13 @@ function iniciarTimer() {
       pararTimer();
       alert("Tempo esgotado! A prova será finalizada.");
       renderResultado();
+    } else {
+      salvarProva(); // guarda o tempo que falta
     }
   };
-  tick();
+  clearInterval(timer);
   timer = setInterval(tick, 1000);
+  tick();
 }
 
 /* ---------- histórico de resultados ---------- */
@@ -335,7 +339,23 @@ function blocoBackup() {
   const linha = el("div", "hero-botoes");
 
   const exp = el("button", "btn", "Exportar backup");
-  exp.onclick = () => {
+  exp.onclick = async () => {
+    // Dentro do app o download do navegador não funciona: grava o arquivo e abre o "Compartilhar".
+    if (window.Capacitor?.isNativePlatform()) {
+      const { Filesystem, Share } = window.Capacitor.Plugins;
+      try {
+        const { uri } = await Filesystem.writeFile({
+          path: "resultados-simulado.json",
+          data: JSON.stringify(lerHistorico(), null, 2),
+          directory: "CACHE",
+          encoding: "utf8"
+        });
+        await Share.share({ files: [uri] });
+      } catch (e) {
+        if (!/cancel/i.test(e?.message)) alert("Não foi possível exportar o backup.");
+      }
+      return;
+    }
     const blob = new Blob([JSON.stringify(lerHistorico(), null, 2)], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
@@ -438,18 +458,69 @@ function comecar() {
     const ordem = embaralhar(q.alternativas.map((_, i) => i));
     return {
       q,
+      ordem,
       alternativas: ordem.map((i) => q.alternativas[i]),
       correta: ordem.indexOf(q.correta),
       marcada: null
     };
   });
   const agora = Date.now();
-  estado = { itens: sorteadas, atual: 0, inicio: agora, fim: agora + DURACAO * 1000, salvo: false };
+  estado = { itens: sorteadas, atual: 0, fim: agora + DURACAO * 1000, salvo: false };
   iniciarTimer();
   renderQuestao();
 }
 
+/* ---------- prova em andamento ---------- */
+// Salva a prova a cada mudança, para não perdê-la se o app for fechado.
+const CHAVE_PROVA = "simulado-detran-prova";
+
+function salvarProva() {
+  const { itens, atual, fim, pausadoEm } = estado;
+  const resta = fim - (pausadoEm ?? Date.now()); // milissegundos
+  const dados = { atual, resta, itens: itens.map((i) => ({ id: i.q.id, ordem: i.ordem, marcada: i.marcada })) };
+  try { localStorage.setItem(CHAVE_PROVA, JSON.stringify(dados)); } catch { /* sem armazenamento */ }
+}
+function apagarProva() {
+  try { localStorage.removeItem(CHAVE_PROVA); } catch { /* sem armazenamento */ }
+}
+
+// O cronômetro pausa enquanto o app está fechado ou em segundo plano.
+document.addEventListener("visibilitychange", () => {
+  if (!estado || estado.salvo) return;
+  if (document.hidden) {
+    estado.pausadoEm = Date.now();
+    salvarProva();
+  } else if (estado.pausadoEm) {
+    estado.fim += Date.now() - estado.pausadoEm;
+    delete estado.pausadoEm;
+  }
+});
+
+// Reabre a prova interrompida, com o tempo que faltava.
+function retomarProva() {
+  let itens, dados;
+  try {
+    dados = JSON.parse(localStorage.getItem(CHAVE_PROVA));
+    if (!dados) return;
+    const porId = new Map(QUESTOES.map((q) => [q.id, q]));
+    itens = dados.itens.map(({ id, ordem, marcada }) => {
+      const q = porId.get(id);
+      if (!q || ordem.length !== q.alternativas.length) throw new Error("o banco de questões mudou");
+      return { q, ordem, marcada, alternativas: ordem.map((i) => q.alternativas[i]), correta: ordem.indexOf(q.correta) };
+    });
+    if (!itens[dados.atual] || !Number.isFinite(dados.resta)) throw new Error("prova inválida");
+  } catch {
+    apagarProva();
+    return;
+  }
+  estado = { itens, atual: dados.atual, fim: Date.now() + dados.resta, salvo: false };
+  renderQuestao();
+  mostrarAba("simulado");
+  iniciarTimer();
+}
+
 function renderQuestao() {
+  salvarProva();
   const { itens, atual } = estado;
   const item = itens[atual];
   const box = $("simulado");
@@ -519,7 +590,7 @@ function renderResultado() {
   const { itens } = estado;
   const acertos = itens.filter((i) => i.marcada === i.correta).length;
   const aprovado = acertos >= Math.ceil(itens.length * 0.7);
-  const segundos = Math.round((Math.min(Date.now(), estado.fim) - estado.inicio) / 1000);
+  const segundos = Math.round(DURACAO - Math.max(0, estado.fim - Date.now()) / 1000);
 
   if (!estado.salvo) {
     estado.salvo = true;
@@ -532,6 +603,7 @@ function renderResultado() {
     });
     lista.unshift({ data: Date.now(), acertos, total: itens.length, aprovado, segundos, porCategoria });
     gravarHistorico(lista);
+    apagarProva();
   }
 
   const box = $("simulado");
@@ -600,3 +672,10 @@ function iniciarApp() {
 
 migrarDadosAntigos();
 iniciarApp();
+retomarProva();
+
+/* ---------- botão voltar do Android ---------- */
+window.Capacitor?.Plugins?.App?.addListener("backButton", () => {
+  if ($("tab-inicio").classList.contains("ativo")) window.Capacitor.Plugins.App.exitApp();
+  else $("tab-inicio").click();
+});

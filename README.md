@@ -46,3 +46,22 @@ navegador ou do app. Por isso há exportação e importação de backup na aba R
 e nenhum dado pessoal é coletado.
 
 As respostas das questões foram escritas de memória e devem ser conferidas no CTB e no manual do Detran do seu estado.
+
+## App Android (Play Store)
+
+O app é o próprio site empacotado com [Capacitor](https://capacitorjs.com). Funciona offline.
+
+Precisa de Node 24+ e Android Studio 2026.1.4 ou mais novo.
+
+```
+npm install
+npm run android   # depois de qualquer mudança no site ou nas questões
+npm run abrir     # abre o projeto no Android Studio
+```
+
+No Android Studio: **Run ▶** testa no celular; **Build > Generate Signed App Bundle** gera o `.aab` enviado à Play Store.
+
+- Guarde a chave de assinatura (`.jks`) e a senha em lugar seguro, fora do git.
+- A cada nova versão, aumente `versionCode` em `android/app/build.gradle`.
+- O `appId` (`br.com.simuladocnh.app`) não pode mudar depois do primeiro envio.
+- `loja/icone-512.png` é o ícone da ficha da loja.

@@ -270,7 +270,7 @@
       "Sentido proibido"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A placa PARE (R-1), a única octogonal, obriga a parar antes de entrar ou cruzar a via, mesmo que não venha ninguém."
   },
   {
     "id": 22,
@@ -283,7 +283,7 @@
       "Permitido durante o dia"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Art. 165 do CTB: dirigir sob influência de álcool é infração gravíssima, com multa multiplicada e suspensão do direito de dirigir. Conforme o nível, também é crime (art. 306)."
   },
   {
     "id": 23,
@@ -296,7 +296,7 @@
       "Apenas no banco dianteiro"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Art. 65 do CTB: o cinto é obrigatório para o condutor e todos os passageiros, em todas as vias, inclusive no banco traseiro."
   },
   {
     "id": 24,
@@ -309,7 +309,7 @@
       "Gravíssima"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Art. 208 do CTB: avançar o sinal vermelho ou o de parada obrigatória é infração gravíssima, pelo alto risco de colisão e atropelamento."
   },
   {
     "id": 25,
@@ -322,7 +322,7 @@
       "Pela calçada"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Art. 29, IX, do CTB: a ultrapassagem é feita pela esquerda. A exceção é quando o veículo da frente sinaliza que vai entrar à esquerda."
   },
   {
     "id": 26,
@@ -335,7 +335,7 @@
       "Comprova o pagamento do IPVA"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A CNH comprova que a pessoa foi aprovada nos exames e está habilitada a conduzir os veículos da categoria indicada."
   },
   {
     "id": 27,
@@ -348,7 +348,7 @@
       "Permitido com pisca-alerta"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A calçada é reservada aos pedestres. Estacionar nela é infração (art. 181, VIII), mesmo por pouco tempo ou com o pisca-alerta ligado."
   },
   {
     "id": 28,
@@ -361,7 +361,7 @@
       "Apenas em rodovias"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Art. 70 do CTB: quem atravessa na faixa tem prioridade, respeitado o semáforo onde houver."
   },
   {
     "id": 29,
@@ -374,7 +374,7 @@
       "Para apressar pedestres"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Art. 41 do CTB: a buzina serve como advertência, em toques breves, para evitar acidentes. Não serve para apressar nem cumprimentar."
   },
   {
     "id": 30,
@@ -387,7 +387,7 @@
       "Infração gravíssima"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Art. 162, I, do CTB: conduzir sem CNH ou Permissão para Dirigir é infração gravíssima, com multa multiplicada."
   },
   {
     "id": 31,
@@ -400,7 +400,7 @@
       "Título de eleitor"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O CRLV (Certificado de Registro e Licenciamento de Veículo), hoje também digital, comprova que o veículo está licenciado para circular."
   },
   {
     "id": 32,
@@ -413,7 +413,7 @@
       "Acelere"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A luz vermelha indica parada obrigatória: o veículo deve ficar antes da linha de retenção até abrir o verde."
   },
   {
     "id": 33,
@@ -426,7 +426,7 @@
       "Economizar combustível"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A distância de segurança dá tempo e espaço para reagir e frear se o veículo da frente parar de repente."
   },
   {
     "id": 34,
@@ -439,7 +439,7 @@
       "Infração leve"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Art. 252, parágrafo único, do CTB: segurar ou manusear o celular ao dirigir é infração gravíssima, pois tira as mãos, os olhos e a atenção da via."
   },
   {
     "id": 35,
@@ -452,7 +452,7 @@
       "Apenas quando houver outros veículos"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Art. 35 do CTB: antes de qualquer manobra, como virar ou trocar de faixa, o condutor deve avisar os demais com a seta."
   },
   {
     "id": 36,
@@ -465,7 +465,7 @@
       "Proibido ultrapassar"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A letra E cortada por uma faixa vermelha (R-6a) proíbe estacionar. A parada rápida para embarque e desembarque continua permitida."
   },
   {
     "id": 37,
@@ -478,7 +478,7 @@
       "Motoristas de ônibus"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O capacete protege a cabeça em quedas e é obrigatório para o condutor e o passageiro de motocicletas e similares (arts. 54 e 55 do CTB)."
   },
   {
     "id": 38,
@@ -491,7 +491,7 @@
       "2 anos"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Art. 148 do CTB: a PPD vale por 1 ano. A CNH definitiva só é concedida se o condutor não cometer infração grave ou gravíssima nem repetir infração média nesse período."
   },
   {
     "id": 39,
@@ -504,7 +504,7 @@
       "Nenhuma punição"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O descumprimento da sinalização é infração e pode gerar multa, pontos na CNH e outras penalidades e medidas previstas no CTB."
   },
   {
     "id": 40,
@@ -517,7 +517,7 @@
       "Facilitar estacionamento"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O CTB organiza o trânsito, define direitos, deveres e infrações e tem como prioridade a segurança e a preservação da vida."
   },
   {
     "id": 41,
@@ -530,7 +530,7 @@
       "Fundo laranja"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O padrão das placas de regulamentação é fundo branco, borda vermelha e símbolo preto. PARE e Dê a Preferência são exceções de formato."
   },
   {
     "id": 42,
@@ -543,7 +543,7 @@
       "Sentido obrigatório"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O triângulo com o vértice para baixo (R-2) manda dar a preferência: reduza e, se vier alguém pela outra via, pare."
   },
   {
     "id": 43,
@@ -556,7 +556,7 @@
       "Escola"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O E significa estacionamento e a faixa vermelha que o corta indica proibição."
   },
   {
     "id": 44,
@@ -569,7 +569,7 @@
       "Cruzamento ferroviário"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "É uma placa de advertência: avisa sobre a curva para que o condutor reduza a velocidade antes de chegar a ela."
   },
   {
     "id": 45,
@@ -582,7 +582,7 @@
       "Pista dupla"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A placa de sentido proibido (R-3) impede a entrada na via ou no sentido sinalizado, por exemplo na contramão de uma via de mão única."
   },
   {
     "id": 46,
@@ -595,7 +595,7 @@
       "Por apitos"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Sinalização horizontal é a aplicada no chão: linhas, faixas, setas, símbolos e legendas pintados no pavimento."
   },
   {
     "id": 47,
@@ -608,7 +608,7 @@
       "Área exclusiva de pedestres"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A linha amarela separa sentidos opostos e, quando contínua, indica que não se pode ultrapassar por ali."
   },
   {
     "id": 48,
@@ -621,7 +621,7 @@
       "Indicar velocidade máxima"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "É uma placa de advertência: alerta o condutor para que reduza a velocidade e fique atento a pessoas atravessando."
   },
   {
     "id": 49,
@@ -634,7 +634,7 @@
       "Um túnel"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A placa de lombada avisa sobre a elevação na pista, para que o condutor reduza antes e não perca o controle nem danifique o veículo."
   },
   {
     "id": 50,
@@ -647,7 +647,7 @@
       "Oficina mecânica"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "É uma placa de indicação de serviço, que mostra ao usuário onde há atendimento de saúde."
   },
   {
     "id": 51,
@@ -660,7 +660,7 @@
       "Trânsito livre"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O amarelo avisa que o sinal vai fechar. Pare, a menos que já não seja possível fazê-lo com segurança."
   },
   {
     "id": 52,
@@ -673,7 +673,7 @@
       "Proibido passar"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O verde autoriza seguir, mas não dispensa a atenção: não se deve avançar se o cruzamento estiver bloqueado ou houver pedestres atravessando."
   },
   {
     "id": 53,
@@ -686,7 +686,7 @@
       "Velocidade exclusiva para caminhões"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A placa de velocidade máxima (R-19) é de regulamentação: o limite indicado é obrigatório."
   },
   {
     "id": 54,
@@ -699,7 +699,7 @@
       "É apenas uma recomendação"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Art. 89 do CTB: as ordens do agente de trânsito prevalecem sobre os semáforos, as demais sinalizações e as regras de circulação."
   },
   {
     "id": 55,
@@ -712,7 +712,7 @@
       "Pista exclusiva"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A placa adverte que o piso pode reduzir a aderência, principalmente quando molhado. Reduza a velocidade e evite freadas e manobras bruscas."
   },
   {
     "id": 56,
@@ -725,7 +725,7 @@
       "Utilizar a buzina constantemente"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Direção defensiva é dirigir de modo a evitar acidentes, apesar das condições adversas e dos erros dos outros."
   },
   {
     "id": 57,
@@ -738,7 +738,7 @@
       "Desligar os faróis"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A água reduz a aderência e a visibilidade, o que aumenta a distância necessária para parar."
   },
   {
     "id": 58,
@@ -751,7 +751,7 @@
       "O freio trava"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Na aquaplanagem, forma-se uma lâmina de água entre o pneu e o asfalto, e o condutor perde o controle da direção e dos freios."
   },
   {
     "id": 59,
@@ -764,7 +764,7 @@
       "Pisca-alerta durante todo o percurso"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O farol baixo ilumina a pista sem ofuscar. O farol alto reflete nas gotas da neblina e piora a visão."
   },
   {
     "id": 60,
@@ -777,7 +777,7 @@
       "Apagar os faróis"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "À noite a visibilidade é menor, é mais difícil avaliar distâncias e há mais risco de sono e ofuscamento."
   },
   {
     "id": 61,
@@ -790,7 +790,7 @@
       "Um defeito no pneu"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Ponto cego é a área ao redor do veículo que os espelhos não mostram. Por isso é preciso virar a cabeça e conferir antes de mudar de faixa."
   },
   {
     "id": 62,
@@ -803,7 +803,7 @@
       "Fazer movimentos perigosos"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Frear bruscamente pode causar colisão traseira. Mantenha a calma e, quando for seguro, facilite a passagem."
   },
   {
     "id": 63,
@@ -816,7 +816,7 @@
       "Melhor frenagem"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Sem sulcos, o pneu não escoa a água nem agarra bem ao piso, o que favorece derrapagens e aquaplanagem."
   },
   {
     "id": 64,
@@ -829,7 +829,7 @@
       "Ultrapassar rapidamente"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Crianças podem atravessar de repente. Em velocidade baixa há mais tempo para reagir e a parada é mais curta."
   },
   {
     "id": 65,
@@ -842,7 +842,7 @@
       "Mais atenção"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O cansaço diminui a atenção e torna as reações mais lentas, podendo levar o condutor a cochilar."
   },
   {
     "id": 66,
@@ -855,7 +855,7 @@
       "Desligar o motor"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Reduzindo antes, o veículo entra estável na curva. Frear forte dentro dela pode fazer perder a aderência."
   },
   {
     "id": 67,
@@ -868,7 +868,7 @@
       "A distância percorrida após estacionar"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "É o quanto o veículo anda entre o condutor perceber o perigo e começar a agir, por exemplo pisando no freio."
   },
   {
     "id": 68,
@@ -881,7 +881,7 @@
       "A distância de ultrapassagem"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "É o trecho percorrido desde o acionamento dos freios até a parada total. Aumenta com a velocidade, a pista molhada e pneus ou freios ruins."
   },
   {
     "id": 69,
@@ -894,7 +894,7 @@
       "Controlar o motor"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Os retrovisores mostram o que acontece atrás e nas laterais, informação essencial antes de qualquer manobra."
   },
   {
     "id": 70,
@@ -907,7 +907,7 @@
       "Descer com o veículo desengrenado"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O freio motor, com marcha engrenada, segura o veículo e evita superaquecer os freios. Descer em ponto morto é infração (art. 231, IX, do CTB)."
   },
   {
     "id": 71,
@@ -920,7 +920,7 @@
       "Remover os veículos"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Sinalizar evita um novo acidente, e chamar o socorro garante atendimento especializado. Mexer nas vítimas sem preparo pode agravar as lesões."
   },
   {
     "id": 72,
@@ -933,7 +933,7 @@
       "199"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "192 é o SAMU. Os demais mais usados são 190 (Polícia Militar), 191 (PRF) e 193 (Bombeiros)."
   },
   {
     "id": 73,
@@ -946,7 +946,7 @@
       "Levantá-la imediatamente"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Movimentar sem necessidade pode agravar lesões na coluna. Chame o socorro e observe se a vítima respira."
   },
   {
     "id": 74,
@@ -959,7 +959,7 @@
       "Lavar com combustível"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A compressão direta sobre o ferimento, com pano limpo, é a forma mais eficaz de conter o sangramento até o socorro chegar."
   },
   {
     "id": 75,
@@ -972,7 +972,7 @@
       "Caminhar para melhorar a circulação"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Mover o membro fraturado pode deslocar o osso e lesar vasos e nervos, além de aumentar a dor."
   },
   {
     "id": 76,
@@ -985,7 +985,7 @@
       "Colocar a vítima em pé"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Retirar o capacete sem técnica pode movimentar o pescoço e agravar uma lesão na coluna."
   },
   {
     "id": 77,
@@ -998,7 +998,7 @@
       "197"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "193 é o número do Corpo de Bombeiros, acionado em incêndios, resgates e vítimas presas nas ferragens."
   },
   {
     "id": 78,
@@ -1011,7 +1011,7 @@
       "Impedir a chegada do socorro"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A sinalização avisa os outros condutores a tempo de reduzir, protegendo as vítimas e quem presta socorro."
   },
   {
     "id": 79,
@@ -1024,7 +1024,7 @@
       "Estourar as bolhas"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A água corrente resfria a pele e limita o dano. Pasta, manteiga e outras substâncias contaminam, e estourar bolhas facilita infecções."
   },
   {
     "id": 80,
@@ -1037,7 +1037,7 @@
       "Fazer massagem nas costas"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Qualquer movimento, principalmente do pescoço, pode lesar a medula e causar paralisia."
   },
   {
     "id": 81,
@@ -1050,7 +1050,7 @@
       "Somente se estiver calor"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Uma pessoa inconsciente não consegue engolir com segurança e pode engasgar ou aspirar o líquido."
   },
   {
     "id": 82,
@@ -1063,7 +1063,7 @@
       "Colocar a vítima sentada"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Na parada cardiorrespiratória cada minuto conta: as compressões mantêm o sangue circulando até a chegada do socorro."
   },
   {
     "id": 83,
@@ -1076,7 +1076,7 @@
       "Identificar os culpados"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A prioridade é proteger a vida: evitar que o acidente gere outros e garantir o atendimento. A apuração de culpa vem depois."
   },
   {
     "id": 84,
@@ -1089,7 +1089,7 @@
       "Colocar objetos no nariz"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Com a cabeça inclinada para a frente, o sangue escorre para fora. Para trás, pode ser engolido ou aspirado."
   },
   {
     "id": 85,
@@ -1102,7 +1102,7 @@
       "Para facilitar o trânsito"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A retirada sem técnica pode agravar lesões. Só se justifica diante de perigo, como incêndio, ou com orientação do socorro."
   },
   {
     "id": 86,
@@ -1115,7 +1115,7 @@
       "Acionar os limpadores"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A embreagem desacopla o motor do câmbio para permitir arrancar, parar e trocar de marcha."
   },
   {
     "id": 87,
@@ -1128,7 +1128,7 @@
       "Limpar os vidros"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O óleo forma uma película entre as peças móveis, reduzindo atrito e desgaste, e ajuda a retirar calor e impurezas."
   },
   {
     "id": 88,
@@ -1141,7 +1141,7 @@
       "Resfriar o radiador"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A bateria guarda energia para dar a partida e alimentar os equipamentos com o motor desligado."
   },
   {
     "id": 89,
@@ -1154,7 +1154,7 @@
       "Transmissão"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O radiador resfria o líquido que circula pelo motor, mantendo a temperatura de trabalho."
   },
   {
     "id": 90,
@@ -1167,7 +1167,7 @@
       "Ligar o motor"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Os amortecedores controlam o vaivém das molas e mantêm os pneus em contato com o solo."
   },
   {
     "id": 91,
@@ -1180,7 +1180,7 @@
       "Aumento da vida útil em qualquer situação"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Pneu murcho ou cheio demais gasta de forma desigual e prejudica a dirigibilidade, a frenagem e o consumo."
   },
   {
     "id": 92,
@@ -1193,7 +1193,7 @@
       "Acionar os faróis"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O ABS alivia e reaplica a pressão rapidamente para as rodas não travarem, permitindo desviar durante a frenagem."
   },
   {
     "id": 93,
@@ -1206,7 +1206,7 @@
       "Farol ligado"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A luz avisa que o óleo não está chegando com pressão às peças. Pare com segurança e desligue o motor para não danificá-lo."
   },
   {
     "id": 94,
@@ -1219,7 +1219,7 @@
       "Lubrificar o motor"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O alternador gera eletricidade com o motor funcionando, alimentando os equipamentos e recarregando a bateria."
   },
   {
     "id": 95,
@@ -1232,7 +1232,7 @@
       "Controlar o escapamento"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Ele retém poeira e sujeira antes que o ar entre no motor, evitando desgaste e consumo excessivo."
   },
   {
     "id": 96,
@@ -1245,7 +1245,7 @@
       "Redução do desgaste dos pneus"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Sem líquido suficiente o calor do motor não é dissipado, podendo causar danos graves."
   },
   {
     "id": 97,
@@ -1258,7 +1258,7 @@
       "Controlar a suspensão"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A vela solta a faísca que inflama a mistura de ar e combustível dentro dos cilindros."
   },
   {
     "id": 98,
@@ -1271,7 +1271,7 @@
       "A quantidade de combustível"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O velocímetro mostra a velocidade em km/h. Temperatura, óleo e combustível têm indicadores próprios."
   },
   {
     "id": 99,
@@ -1284,7 +1284,7 @@
       "Controlar o combustível"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Os freios transformam o movimento em calor por atrito, diminuindo a velocidade ou parando o veículo."
   },
   {
     "id": 100,
@@ -1297,7 +1297,7 @@
       "Substituir os documentos do veículo"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Revisar antes de quebrar evita panes e acidentes e costuma sair mais barato que o conserto."
   },
   {
     "id": 101,
@@ -1310,7 +1310,7 @@
       "Melhorar a visibilidade"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A fumaça leva gases e partículas que poluem o ar e prejudicam a saúde."
   },
   {
     "id": 102,
@@ -1323,7 +1323,7 @@
       "Acelerar desnecessariamente"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Motor regulado queima melhor o combustível, consome menos e polui menos."
   },
   {
     "id": 103,
@@ -1336,7 +1336,7 @@
       "Economia de combustível"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Ruído excessivo é poluição sonora: causa estresse, atrapalha o sono e prejudica a audição."
   },
   {
     "id": 104,
@@ -1349,7 +1349,7 @@
       "Aumentar a velocidade"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O catalisador transforma parte dos gases tóxicos do escapamento em substâncias menos nocivas."
   },
   {
     "id": 105,
@@ -1362,7 +1362,7 @@
       "Permitido em baixa velocidade"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Art. 172 do CTB: atirar objetos ou substâncias do veículo é infração. O lixo também polui e pode causar acidentes."
   },
   {
     "id": 106,
@@ -1375,7 +1375,7 @@
       "Desgastar os pneus rapidamente"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Acelerar com suavidade, trocar de marcha na hora certa e evitar freadas bruscas gasta menos combustível."
   },
   {
     "id": 107,
@@ -1388,7 +1388,7 @@
       "Imprudência"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Respeitar os usuários mais vulneráveis é dever de todos e demonstra convivência responsável no trânsito."
   },
   {
     "id": 108,
@@ -1401,7 +1401,7 @@
       "Eliminar as leis de trânsito"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Um ônibus leva o equivalente a muitos carros, o que reduz congestionamentos e poluição."
   },
   {
     "id": 109,
@@ -1414,7 +1414,7 @@
       "Sinalização correta"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A buzina usada sem necessidade aumenta o ruído urbano."
   },
   {
     "id": 110,
@@ -1427,7 +1427,7 @@
       "Melhorar a buzina"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O escapamento em bom estado abafa o ruído do motor e direciona os gases corretamente."
   },
   {
     "id": 111,
@@ -1440,7 +1440,7 @@
       "Do veículo mais rápido"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Art. 29, III, \"c\", do CTB: sem sinalização, tem preferência quem vem pela direita. Em rodovia ou rotatória valem regras próprias."
   },
   {
     "id": 112,
@@ -1453,7 +1453,7 @@
       "Ignorar a sirene"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Art. 29, VII, do CTB: veículos de emergência em serviço, com alarme e luzes, têm prioridade. Libere a faixa da esquerda e pare se preciso."
   },
   {
     "id": 113,
@@ -1466,7 +1466,7 @@
       "Para estacionar em qualquer momento"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O acostamento serve para parada em emergências e, onde não há calçada, para pedestres e ciclistas. Trafegar ou ultrapassar por ele é infração."
   },
   {
     "id": 114,
@@ -1479,7 +1479,7 @@
       "Parar sobre os trilhos"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O trem não consegue parar a tempo e tem preferência. O condutor deve parar antes da linha férrea e só atravessar com segurança (art. 212 do CTB)."
   },
   {
     "id": 115,
@@ -1492,7 +1492,7 @@
       "Para estacionar em local proibido"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O pisca-alerta indica emergência, veículo imobilizado ou situação determinada pela sinalização (art. 40 do CTB)."
   },
   {
     "id": 116,
@@ -1505,7 +1505,7 @@
       "Medir a velocidade"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Os retrovisores ampliam a visão para trás e para os lados, necessária antes de mudar de faixa, virar ou parar."
   },
   {
     "id": 117,
@@ -1518,7 +1518,7 @@
       "Sem cinto em trajetos curtos"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Art. 64 do CTB: abaixo de 10 anos e de 1,45 m, a criança vai no banco traseiro com bebê-conforto, cadeirinha ou assento de elevação, salvo exceções regulamentadas."
   },
   {
     "id": 118,
@@ -1531,7 +1531,7 @@
       "O veículo da frente estiver distante"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O condutor deve obedecer à ordem de parada do agente (art. 195 do CTB). Fugir de bloqueio policial é infração gravíssima."
   },
   {
     "id": 119,
@@ -1544,7 +1544,7 @@
       "Distração"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O condutor defensivo fica atento, prevê os riscos e age com calma para evitá-los."
   },
   {
     "id": 120,
@@ -1557,7 +1557,7 @@
       "Facilitar ultrapassagens"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O foco da segurança no trânsito é proteger a vida e a integridade das pessoas."
   },
   {
     "id": 121,
@@ -1585,7 +1585,7 @@
       "Aumentar a velocidade para ultrapassar logo"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "É a placa R-7, proibido ultrapassar: no trecho, não se pode passar o veículo que segue à frente."
   },
   {
     "id": 123,
@@ -1599,7 +1599,7 @@
       "Ultrapassagem pela esquerda"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A seta virando à esquerda, cortada pela faixa vermelha, proíbe a conversão à esquerda (R-4a)."
   },
   {
     "id": 124,
@@ -1613,7 +1613,7 @@
       "Seguir por outro caminho permitido para chegar ao destino"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A placa proíbe apenas aquele movimento. Siga e use um percurso permitido para chegar ao destino."
   },
   {
     "id": 125,
@@ -1627,7 +1627,7 @@
       "Estacionar à direita"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A seta virando à direita, cortada pela faixa vermelha, proíbe a conversão à direita (R-4b)."
   },
   {
     "id": 126,
@@ -1641,7 +1641,7 @@
       "Curva em U à frente"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A seta em forma de U cortada proíbe o retorno (R-5a)."
   },
   {
     "id": 127,
@@ -1655,7 +1655,7 @@
       "Permitido com o pisca-alerta ligado"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Desobedecer à placa que proíbe o retorno é infração (art. 206 do CTB), independentemente do horário ou do movimento."
   },
   {
     "id": 128,
@@ -1669,7 +1669,7 @@
       "Proibido parar e estacionar"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "O X (R-6c) proíbe parar e estacionar. Uma única faixa diagonal proibiria apenas o estacionamento."
   },
   {
     "id": 129,
@@ -1683,7 +1683,7 @@
       "Pode estacionar à noite"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "No trecho com R-6c não é permitido nem estacionar nem fazer a parada rápida para embarque e desembarque."
   },
   {
     "id": 130,
@@ -1697,7 +1697,7 @@
       "Caminhões"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O símbolo de bicicleta cortado em placa de borda vermelha proíbe o trânsito de bicicletas (R-12)."
   },
   {
     "id": 131,
@@ -1711,7 +1711,7 @@
       "A parada de ônibus"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A figura de pedestre cortada proíbe o trânsito a pé no local (R-29)."
   },
   {
     "id": 132,
@@ -1725,7 +1725,7 @@
       "Siga em frente (sentido obrigatório)"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A placa circular azul com seta branca impõe uma obrigação: seguir na direção indicada."
   },
   {
     "id": 133,
@@ -1739,7 +1739,7 @@
       "Atrativos turísticos"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "As placas de obrigação, mesmo com fundo azul, pertencem ao grupo de regulamentação e devem ser obedecidas."
   },
   {
     "id": 134,
@@ -1753,7 +1753,7 @@
       "Pare"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A seta para a esquerda em placa de obrigação determina a conversão à esquerda."
   },
   {
     "id": 135,
@@ -1767,7 +1767,7 @@
       "Dar a preferência"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A seta para a direita em placa de obrigação determina a conversão à direita."
   },
   {
     "id": 136,
@@ -1781,7 +1781,7 @@
       "Cruzamento de vias à frente"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "O losango amarelo com uma cruz adverte sobre um cruzamento: reduza e observe os dois lados."
   },
   {
     "id": 137,
@@ -1795,7 +1795,7 @@
       "Pista estreita"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O desenho em T mostra que a via termina em outra: será preciso virar à direita ou à esquerda."
   },
   {
     "id": 138,
@@ -1809,7 +1809,7 @@
       "Início de pista dupla"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O desenho em Y avisa que a via se divide em duas. Escolha a direção com antecedência."
   },
   {
     "id": 139,
@@ -1823,7 +1823,7 @@
       "Cruzamento de vias"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O traçado sinuoso com duas curvas opostas indica uma sequência de curvas em S."
   },
   {
     "id": 140,
@@ -1837,7 +1837,7 @@
       "Reduzir a velocidade e redobrar a atenção"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A advertência pede cautela: reduza antes das curvas, mantenha-se na faixa e não ultrapasse sem visibilidade."
   },
   {
     "id": 141,
@@ -1851,7 +1851,7 @@
       "Velocidade controlada por radar"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A placa amarela com o desenho de um semáforo avisa que há um mais adiante, para o condutor se preparar para parar."
   },
   {
     "id": 142,
@@ -1865,7 +1865,7 @@
       "Começa uma pista dupla com canteiro"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "As setas em sentidos opostos avisam que a via passa a ter mão dupla: mantenha-se à direita."
   },
   {
     "id": 143,
@@ -1879,7 +1879,7 @@
       "Trecho em obras"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "As linhas que se aproximam mostram que a pista vai ficar mais estreita. Reduza e dê atenção a quem vem."
   },
   {
     "id": 144,
@@ -1893,7 +1893,7 @@
       "Posto de abastecimento"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A bomba de combustível em placa azul informa a existência de um posto."
   },
   {
     "id": 145,
@@ -1907,7 +1907,7 @@
       "Sinalização temporária de obras"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Placas de serviços auxiliares informam onde há apoio ao usuário. Fazem parte da sinalização de indicação."
   },
   {
     "id": 146,
@@ -1921,7 +1921,7 @@
       "Ponto de ônibus"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O garfo e a faca são o símbolo de serviço de alimentação."
   },
   {
     "id": 147,
@@ -1935,7 +1935,7 @@
       "Obras"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Placas verdes orientam o trajeto, informando direções e destinos."
   },
   {
     "id": 148,
@@ -1949,7 +1949,7 @@
       "O nome do destino e a distância até ele"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A placa mostra o destino e quantos quilômetros faltam para chegar a ele."
   },
   {
     "id": 149,
@@ -1963,7 +1963,7 @@
       "Posto policial"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O fundo marrom é o padrão das placas de atrativos turísticos."
   },
   {
     "id": 150,
@@ -1977,7 +1977,7 @@
       "Serviços de abastecimento"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A cor laranja destaca a sinalização de obras, que altera temporariamente as condições da via."
   },
   {
     "id": 151,
@@ -1991,7 +1991,7 @@
       "Faixa exclusiva de ônibus"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Linha amarela separa sentidos opostos. Sendo dupla e contínua, ninguém pode ultrapassar cruzando-a."
   },
   {
     "id": 152,
@@ -2019,7 +2019,7 @@
       "Permitida para todos"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Vale a linha do seu lado: quem tem a tracejada pode ultrapassar, quem tem a contínua não."
   },
   {
     "id": 154,
@@ -2033,7 +2033,7 @@
       "Pista exclusiva de ônibus"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A linha amarela separa sentidos opostos e, sendo tracejada, permite ultrapassar quando houver segurança."
   },
   {
     "id": 155,
@@ -2047,7 +2047,7 @@
       "Via de mão dupla"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A linha branca separa faixas do mesmo sentido. Contínua, indica que não se deve trocar de faixa."
   },
   {
     "id": 156,
@@ -2061,7 +2061,7 @@
       "Mudar de faixa, com segurança"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A linha tracejada permite a transposição, desde que sinalizada e feita com segurança."
   },
   {
     "id": 157,
@@ -2075,7 +2075,7 @@
       "Linha de ultrapassagem"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A linha de retenção marca o limite onde o veículo deve parar no semáforo ou na parada obrigatória."
   },
   {
     "id": 158,
@@ -2089,7 +2089,7 @@
       "Sobre a faixa de pedestres"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Parando antes da linha de retenção, o veículo não invade a faixa de pedestres nem o cruzamento."
   },
   {
     "id": 159,
@@ -2103,7 +2103,7 @@
       "Ponto de parada de ônibus"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O zebrado marca uma área onde não se deve circular, usada para canalizar o fluxo e separar movimentos."
   },
   {
     "id": 160,
@@ -2117,7 +2117,7 @@
       "O movimento que os veículos da faixa devem fazer"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "As setas no pavimento orientam o posicionamento e indicam os movimentos da faixa, como seguir em frente ou virar."
   },
   {
     "id": 161,
@@ -2131,7 +2131,7 @@
       "Fim do semáforo"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O amarelo piscante não obriga a parar, mas alerta: reduza, observe e siga com cuidado respeitando as regras de preferência."
   },
   {
     "id": 162,
@@ -2145,7 +2145,7 @@
       "Estacionar à esquerda"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A seta verde libera apenas o movimento na direção que aponta."
   },
   {
     "id": 163,
@@ -2159,7 +2159,7 @@
       "Que o pedestre deve correr"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O boneco vermelho indica que a travessia não está liberada. Quando pisca, quem já começou deve concluí-la."
   },
   {
     "id": 164,
@@ -2173,7 +2173,7 @@
       "Dar passagem aos pedestres que estão atravessando"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Art. 214 do CTB: o pedestre que está atravessando tem preferência, inclusive diante de quem converte."
   },
   {
     "id": 165,
@@ -2187,7 +2187,7 @@
       "Freio de estacionamento acionado"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O símbolo de bateria indica que ela não está sendo carregada, geralmente por falha no alternador ou na correia."
   },
   {
     "id": 166,
@@ -2201,7 +2201,7 @@
       "Acelerar para recarregar a bateria"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Sem recarga, o veículo usa só a energia da bateria e pode parar. Procure assistência logo."
   },
   {
     "id": 167,
@@ -2215,7 +2215,7 @@
       "Revisão programada"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O termômetro vermelho avisa que o motor está quente demais. Pare com segurança e desligue-o para evitar danos."
   },
   {
     "id": 168,
@@ -2243,7 +2243,7 @@
       "Porta aberta"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Esse símbolo alerta para o freio de estacionamento acionado ou falha nos freios, como fluido baixo. Verifique antes de seguir."
   },
   {
     "id": 170,
@@ -2257,7 +2257,7 @@
       "Não influencia na partida"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Rodar com o freio de mão puxado, mesmo parcialmente, desgasta e superaquece os freios e aumenta o consumo."
   },
   {
     "id": 171,
@@ -2271,7 +2271,7 @@
       "Falta de óleo"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A luz ABS que permanece acesa indica falha no sistema. O freio comum funciona, mas as rodas podem travar."
   },
   {
     "id": 172,
@@ -2285,7 +2285,7 @@
       "Que o cinto de segurança não está afivelado"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "É o lembrete de cinto: alguém no veículo, em geral o condutor, está sem o cinto afivelado."
   },
   {
     "id": 173,
@@ -2299,7 +2299,7 @@
       "Falha na bateria"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A bomba de combustível acesa indica que o tanque está na reserva. Ficar sem combustível na via é infração (art. 180 do CTB)."
   },
   {
     "id": 174,
@@ -2327,7 +2327,7 @@
       "Parar sobre a faixa interna"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A seta antes de sair avisa os demais veículos e os pedestres sobre a sua trajetória."
   },
   {
     "id": 176,
@@ -2341,7 +2341,7 @@
       "Sinalizar o veículo parado na via em situação de emergência"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "O triângulo de segurança, equipamento obrigatório, avisa de longe que há um veículo parado."
   },
   {
     "id": 177,
@@ -2355,7 +2355,7 @@
       "Apenas ligar o rádio"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O pisca-alerta e o triângulo avisam quem se aproxima a tempo de reduzir e desviar."
   },
   {
     "id": 178,
@@ -2369,7 +2369,7 @@
       "Automóveis"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O símbolo de caminhão cortado proíbe o trânsito desses veículos (R-9)."
   },
   {
     "id": 179,
@@ -2383,7 +2383,7 @@
       "Velocidade mínima"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A medida entre setas na vertical indica a altura máxima (R-15). Veículos mais altos não podem passar."
   },
   {
     "id": 180,
@@ -2397,7 +2397,7 @@
       "Largura máxima permitida"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A medida entre setas na horizontal limita a largura dos veículos (R-16)."
   },
   {
     "id": 181,
@@ -2411,7 +2411,7 @@
       "Distância de segurança"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O \"t\" significa toneladas: é o limite de peso bruto total permitido (R-14)."
   },
   {
     "id": 182,
@@ -2425,7 +2425,7 @@
       "Faixa para motocicletas"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A legenda ÔNIBUS reserva a faixa a esses veículos. Circular nela sem autorização é infração (art. 184 do CTB)."
   },
   {
     "id": 183,
@@ -2439,7 +2439,7 @@
       "Área de estacionamento de motos"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O símbolo de bicicleta identifica a ciclofaixa, parte da pista separada por pintura para os ciclistas."
   },
   {
     "id": 184,
@@ -2453,7 +2453,7 @@
       "O farol alto está ligado"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A luz azul no painel é o indicador de farol alto. Abaixe o farol ao cruzar ou seguir outro veículo."
   },
   {
     "id": 185,
@@ -2481,7 +2481,7 @@
       "Falta de combustível"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "As setas verdes mostram que o indicador de direção está ligado. Piscando as duas juntas, é o pisca-alerta."
   },
   {
     "id": 187,
@@ -2495,7 +2495,7 @@
       "Porta mal fechada"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O símbolo de pneu com exclamação avisa que a pressão está fora do indicado em um ou mais pneus."
   },
   {
     "id": 188,
@@ -2509,7 +2509,7 @@
       "Verificar e calibrar os pneus conforme o manual do veículo"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Calibre com os pneus frios, na pressão indicada pelo fabricante. Se a luz voltar, procure um possível furo."
   },
   {
     "id": 189,
@@ -2523,7 +2523,7 @@
       "Atrativo turístico"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O escudo com a sigla BR é o marcador das rodovias federais."
   },
   {
     "id": 190,
@@ -2537,7 +2537,7 @@
       "A parada para embarque"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A buzina cortada proíbe acionar sinal sonoro, usado por exemplo perto de hospitais (R-20)."
   },
   {
     "id": 191,
@@ -2875,7 +2875,7 @@
       "CRV (Certificado de Registro de Veículo)"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "O CRV é o documento de registro, ligado à propriedade e usado na transferência. O CRLV comprova o licenciamento anual."
   },
   {
     "id": 217,
@@ -2992,7 +2992,7 @@
       "12.965, de 2014"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O CTB é a Lei nº 9.503, de 23 de setembro de 1997, em vigor desde 1998 e alterada várias vezes desde então."
   },
   {
     "id": 226,
@@ -3057,7 +3057,7 @@
       "Somente perda de pontos leves"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Art. 230, V, do CTB: conduzir veículo não licenciado é infração gravíssima, com multa e medida administrativa sobre o veículo até a regularização."
   },
   {
     "id": 231,
@@ -3070,7 +3070,7 @@
       "Dirigir sempre no acostamento"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Em piso solto a aderência é baixa. Velocidade reduzida e comandos suaves evitam derrapagens."
   },
   {
     "id": 232,
@@ -3083,7 +3083,7 @@
       "A distância necessária para a frenagem"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A distância de frenagem cresce muito com a velocidade: dobrando a velocidade, ela fica cerca de quatro vezes maior."
   },
   {
     "id": 233,
@@ -3096,7 +3096,7 @@
       "A distância de segurança natural"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Álcool, certos remédios e cansaço deixam o cérebro mais lento, e o veículo percorre mais metros antes de o condutor reagir."
   },
   {
     "id": 234,
@@ -3109,7 +3109,7 @@
       "Puxar o freio de mão"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Com ABS, pise firme e mantenha: o próprio sistema impede o travamento. Bombear o pedal atrapalha."
   },
   {
     "id": 235,
@@ -3122,7 +3122,7 @@
       "Acelerar para manter a direção"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Frear ou virar bruscamente pode fazer perder o controle. Mantenha a direção e deixe o veículo perder velocidade."
   },
   {
     "id": 236,
@@ -3135,7 +3135,7 @@
       "Reduzir as marchas para usar o freio motor e acionar o pisca-alerta"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Reduzindo as marchas, o motor ajuda a frear, e o pisca-alerta avisa os demais. Desligar o motor deixa a direção pesada."
   },
   {
     "id": 237,
@@ -3148,7 +3148,7 @@
       "Acelerar para passar logo"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Olhar para a margem direita mantém a referência da pista sem encarar a luz."
   },
   {
     "id": 238,
@@ -3161,7 +3161,7 @@
       "Tomar café e seguir sem parar"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Só o descanso resolve o sono. Café, vento e som alto dão um alerta passageiro e enganoso."
   },
   {
     "id": 239,
@@ -3174,7 +3174,7 @@
       "É recomendado antes de viagens longas"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Muitos remédios causam sono e reflexos lentos. Leia a bula e consulte um médico antes de dirigir."
   },
   {
     "id": 240,
@@ -3187,7 +3187,7 @@
       "Ajustados para dar boa visão da parte traseira e das laterais"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Espelhos bem ajustados reduzem os pontos cegos. O ajuste deve ser feito antes de colocar o veículo em movimento."
   },
   {
     "id": 241,
@@ -3200,7 +3200,7 @@
       "Com os braços totalmente esticados"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Com as mãos em 9 e 15 horas há mais controle e rapidez nas manobras, e o airbag pode abrir sem atingir os braços."
   },
   {
     "id": 242,
@@ -3213,7 +3213,7 @@
       "Ultrapassar em curvas para ganhar tempo"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A ultrapassagem só é segura com visibilidade, espaço suficiente, sinalização e conferência de que ninguém já está ultrapassando você."
   },
   {
     "id": 243,
@@ -3226,7 +3226,7 @@
       "Buzinar e acelerar sempre"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A preferência não impede o erro do outro. Conferir os dois lados evita colisões."
   },
   {
     "id": 244,
@@ -3239,7 +3239,7 @@
       "O fator humano (falha do condutor)"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A maioria dos acidentes envolve falhas humanas, como excesso de velocidade, distração, álcool e imprudência."
   },
   {
     "id": 245,
@@ -3252,7 +3252,7 @@
       "Melhora o consumo de combustível"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Segurança passiva atua durante a colisão, para proteger os ocupantes: cinto, airbag e encosto de cabeça."
   },
   {
     "id": 246,
@@ -3265,7 +3265,7 @@
       "Serve só para o conforto"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Segurança ativa atua antes, para que o acidente não ocorra: freios, direção, pneus e iluminação."
   },
   {
     "id": 247,
@@ -3278,7 +3278,7 @@
       "Frear só quando ele frear"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Caminhões são pesados, demoram a parar e tampam a visão. Se você não vê os espelhos do caminhão, o motorista não vê você."
   },
   {
     "id": 248,
@@ -3291,7 +3291,7 @@
       "Voltadas para o meio-fio"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Se o veículo se mover, o meio-fio segura as rodas. Use também o freio de estacionamento e a marcha engrenada."
   },
   {
     "id": 249,
@@ -3304,7 +3304,7 @@
       "Esperar sempre o veículo de trás passar"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A porta aberta de repente pode derrubar um ciclista ou motociclista. Art. 49 do CTB: só abra sem criar perigo."
   },
   {
     "id": 250,
@@ -3317,7 +3317,7 @@
       "Frear bruscamente"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Em menor velocidade e com o volante firme, é mais fácil corrigir o desvio causado pelo vento."
   },
   {
     "id": 251,
@@ -3330,7 +3330,7 @@
       "Seguir de perto o veículo da frente"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Ir devagar e com farol baixo melhora o controle e a visibilidade. Se não der para ver, pare fora da pista, em local seguro."
   },
   {
     "id": 252,
@@ -3343,7 +3343,7 @@
       "Subestimar riscos e cometer imprudências"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Quem se acha infalível tende a relaxar, correr e ignorar perigos."
   },
   {
     "id": 253,
@@ -3356,7 +3356,7 @@
       "Soltar o freio sempre"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Ver os pneus do veículo da frente garante espaço para desviar se ele enguiçar e reduz o risco de engavetamento."
   },
   {
     "id": 254,
@@ -3369,7 +3369,7 @@
       "Acelerar a fundo antes de soltar a embreagem"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O freio segura o veículo enquanto a embreagem é solta aos poucos, evitando que ele recue e bata em quem está atrás."
   },
   {
     "id": 255,
@@ -3382,7 +3382,7 @@
       "Usar o farol alto"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Crianças podem correr para a rua sem olhar. Velocidade baixa permite parar a tempo."
   },
   {
     "id": 256,
@@ -3395,7 +3395,7 @@
       "100 a 120 por minuto"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "As diretrizes de reanimação indicam de 100 a 120 compressões por minuto para manter a circulação."
   },
   {
     "id": 257,
@@ -3408,7 +3408,7 @@
       "Na lateral das costelas, com um dedo"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "No centro do tórax, sobre o esterno, e com os braços esticados, o peso do corpo comprime o coração de forma eficaz."
   },
   {
     "id": 258,
@@ -3421,7 +3421,7 @@
       "Estado normal após um acidente"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Palidez, pele fria e úmida e pulso fraco e rápido mostram que o sangue não está circulando bem: é o estado de choque."
   },
   {
     "id": 259,
@@ -3434,7 +3434,7 @@
       "Que não respira"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "De lado, a língua não obstrui a garganta e o vômito escorre. Não se usa quando há suspeita de lesão na coluna."
   },
   {
     "id": 260,
@@ -3447,7 +3447,7 @@
       "Proteger a cabeça e afastar objetos, sem colocar nada na boca"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Proteger a cabeça evita ferimentos. Segurar à força pode lesionar, e objetos na boca podem quebrar dentes ou obstruir a respiração."
   },
   {
     "id": 261,
@@ -3460,7 +3460,7 @@
       "Rautek"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "A manobra de Heimlich faz compressões no abdome para expulsar o objeto das vias aéreas."
   },
   {
     "id": 262,
@@ -3473,7 +3473,7 @@
       "Fazer a vítima andar"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Cobrir protege contra infecção. Empurrar o osso pode causar mais lesões em vasos, nervos e tecidos."
   },
   {
     "id": 263,
@@ -3486,7 +3486,7 @@
       "Nenhuma articulação"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Imobilizando as articulações acima e abaixo, o osso quebrado não se move."
   },
   {
     "id": 264,
@@ -3499,7 +3499,7 @@
       "Deitar a vítima, elevar as pernas e mantê-la em local arejado"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Deitada com as pernas elevadas, a pessoa recebe mais sangue no cérebro e se recupera. O ar fresco ajuda."
   },
   {
     "id": 265,
@@ -3512,7 +3512,7 @@
       "Pressionar o objeto para dentro"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O objeto pode estar contendo o sangramento. Retirá-lo pode agravar a hemorragia e a lesão."
   },
   {
     "id": 266,
@@ -3525,7 +3525,7 @@
       "Ignorar o risco de contaminação"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Sangue e secreções podem transmitir doenças. Use luvas ou outra barreira de proteção."
   },
   {
     "id": 267,
@@ -3538,7 +3538,7 @@
       "193"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "191 é o telefone de emergência da Polícia Rodoviária Federal, para as rodovias federais."
   },
   {
     "id": 268,
@@ -3551,7 +3551,7 @@
       "Polícia Militar"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "190 é o número de emergência da Polícia Militar."
   },
   {
     "id": 269,
@@ -3564,7 +3564,7 @@
       "Nada, deixando o atendente adivinhar"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Com o local e a situação das vítimas, o atendente envia os recursos certos e mais rápido."
   },
   {
     "id": 270,
@@ -3577,7 +3577,7 @@
       "Levantar seus braços"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Chamar e tocar nos ombros testa a resposta sem movimentar a cabeça e a coluna."
   },
   {
     "id": 271,
@@ -3590,7 +3590,7 @@
       "Aplicar gotas de limão"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A água remove o corpo estranho sem arranhar. Esfregar ou usar pinça pode ferir a córnea."
   },
   {
     "id": 272,
@@ -3603,7 +3603,7 @@
       "Retirar a vítima de dentro de um veículo com o mínimo de movimento da coluna"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A chave de Rautek apoia a cabeça e o tronco para retirar a vítima quando há perigo imediato, como fogo."
   },
   {
     "id": 273,
@@ -3616,7 +3616,7 @@
       "Levantar a vítima pelos braços"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "De lado, o vômito sai pela boca em vez de ir para os pulmões. Havendo suspeita de lesão na coluna, vire o corpo em bloco."
   },
   {
     "id": 274,
@@ -3629,7 +3629,7 @@
       "Fazê-la caminhar"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A perda de sangue pode levar ao choque. Deitar e aquecer ajuda a preservar a circulação e a temperatura."
   },
   {
     "id": 275,
@@ -3642,7 +3642,7 @@
       "Jogar água nos fios"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O veículo e o solo ao redor podem estar energizados. Só a concessionária ou os bombeiros devem lidar com os fios."
   },
   {
     "id": 276,
@@ -3655,7 +3655,7 @@
       "Transmitir a pressão do pedal às rodas"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "O fluido leva a força do pedal, por pressão hidráulica, até os freios das rodas."
   },
   {
     "id": 277,
@@ -3668,7 +3668,7 @@
       "Melhora da estabilidade"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Pastilhas gastas fazem barulho, aumentam a distância de parada e podem danificar os discos."
   },
   {
     "id": 278,
@@ -3681,7 +3681,7 @@
       "Reduzir o ruído do escapamento"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Ele segura sujeiras do combustível para não entupir bicos injetores nem prejudicar o motor."
   },
   {
     "id": 279,
@@ -3694,7 +3694,7 @@
       "Resfriar o motor"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Ele retira partículas e resíduos do óleo que circula pelo motor, reduzindo o desgaste."
   },
   {
     "id": 280,
@@ -3707,7 +3707,7 @@
       "Sincronizar o funcionamento das partes internas do motor"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "A correia dentada mantém o virabrequim e o comando de válvulas em sincronia. Se romper, o motor pode sofrer danos sérios."
   },
   {
     "id": 281,
@@ -3720,7 +3720,7 @@
       "Aumentar a pressão dos pneus"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "As marchas combinam força e velocidade: as baixas dão força para arrancar e subir, as altas permitem rodar com menos rotação."
   },
   {
     "id": 282,
@@ -3733,7 +3733,7 @@
       "Os freios nunca travem"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Na curva, a roda de fora percorre um caminho maior. O diferencial permite que ela gire mais rápido que a de dentro."
   },
   {
     "id": 283,
@@ -3746,7 +3746,7 @@
       "Ajustar a calibragem dos pneus"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A assistência hidráulica ou elétrica deixa o volante mais leve, principalmente em manobras."
   },
   {
     "id": 284,
@@ -3759,7 +3759,7 @@
       "Desgaste irregular dos pneus e vibração no volante"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "O alinhamento corrige os ângulos das rodas e o balanceamento distribui o peso, evitando vibração e desgaste desigual."
   },
   {
     "id": 285,
@@ -3772,7 +3772,7 @@
       "5 mm"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O mínimo legal é 1,6 mm, indicado pela marca TWI nos sulcos. Abaixo disso o pneu é considerado careca."
   },
   {
     "id": 286,
@@ -3785,7 +3785,7 @@
       "Ser dispensado em viagens curtas"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O estepe só ajuda numa emergência se estiver calibrado e em condições de rodar."
   },
   {
     "id": 287,
@@ -3798,7 +3798,7 @@
       "Lubrificar componentes elétricos"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O fusível se rompe quando a corrente passa do limite, evitando danos e incêndio."
   },
   {
     "id": 288,
@@ -3811,7 +3811,7 @@
       "O condutor pisa no pedal de freio"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "O pedal aciona um interruptor que acende as luzes de freio, avisando quem vem atrás."
   },
   {
     "id": 289,
@@ -3824,7 +3824,7 @@
       "Aumentam a potência do motor"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Palhetas ressecadas deixam riscos e água no vidro, atrapalhando a visão."
   },
   {
     "id": 290,
@@ -3837,7 +3837,7 @@
       "Com o veículo em uma ladeira"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Em piso plano e, em geral, com o motor desligado há alguns minutos, a vareta mostra o nível real. Siga o manual."
   },
   {
     "id": 291,
@@ -3863,7 +3863,7 @@
       "Manter o veículo imobilizado quando parado"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Ele trava as rodas, normalmente as traseiras, para o veículo não se mover quando estacionado ou parado em rampa."
   },
   {
     "id": 293,
@@ -3876,7 +3876,7 @@
       "Alternador e bateria"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "As molas absorvem as irregularidades e os amortecedores controlam a oscilação."
   },
   {
     "id": 294,
@@ -3889,7 +3889,7 @@
       "Armazena o óleo"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A bobina transforma a baixa tensão da bateria em alta tensão para gerar a faísca nas velas."
   },
   {
     "id": 295,
@@ -3902,7 +3902,7 @@
       "Carregar a bateria"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O escapamento leva os gases para fora, reduz o ruído e abriga o catalisador."
   },
   {
     "id": 296,
@@ -3915,7 +3915,7 @@
       "Entregue em postos de coleta ou oficinas que façam o descarte correto"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "O óleo usado é resíduo perigoso, que contamina solo e água. A coleta permite o rerrefino."
   },
   {
     "id": 297,
@@ -3928,7 +3928,7 @@
       "Ser deixados nas ruas"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Pneus descartados acumulam água, favorecendo mosquitos, e queimados poluem o ar. O correto é a destinação para reciclagem."
   },
   {
     "id": 298,
@@ -3941,7 +3941,7 @@
       "Abertas para reaproveitar o ácido"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Baterias têm chumbo e ácido. A devolução ao comerciante ou fabricante garante o tratamento adequado (logística reversa)."
   },
   {
     "id": 299,
@@ -3954,7 +3954,7 @@
       "A purificação do ar"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "O CO₂ retém calor na atmosfera, intensificando o efeito estufa."
   },
   {
     "id": 300,
@@ -3967,7 +3967,7 @@
       "Pode causar intoxicação, principalmente em locais fechados"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "O monóxido de carbono não tem cheiro nem cor e impede o sangue de transportar oxigênio. Nunca deixe o motor ligado em garagem fechada."
   },
   {
     "id": 301,
@@ -3980,7 +3980,7 @@
       "Excesso de ar sempre"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Fumaça preta é sinal de combustível queimando mal, por excesso de combustível ou falta de ar."
   },
   {
     "id": 302,
@@ -3993,7 +3993,7 @@
       "Ocupar a vaga por ter um carro novo"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Essas vagas garantem acesso a quem tem dificuldade de locomoção. Usá-las sem credencial é infração."
   },
   {
     "id": 303,
@@ -4006,7 +4006,7 @@
       "Ninguém"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A rampa é o que permite subir e descer da calçada sobre rodas. Bloqueá-la impede a passagem dessas pessoas."
   },
   {
     "id": 304,
@@ -4019,7 +4019,7 @@
       "Reduzir o número de veículos nas ruas, os congestionamentos e a poluição"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Cada carona é um carro a menos na rua, com menos combustível queimado e menos trânsito."
   },
   {
     "id": 305,
@@ -4032,7 +4032,7 @@
       "Aumentar o som do rádio"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "O silêncio é importante para pacientes e alunos. A buzina deve ficar para situações de risco."
   },
   {
     "id": 306,
@@ -4045,7 +4045,7 @@
       "Produzem mais ruído"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "O motor elétrico não queima combustível, por isso não emite gases no local onde o veículo roda."
   },
   {
     "id": 307,
@@ -4058,7 +4058,7 @@
       "Obrigatório em motocicletas"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "Modificar o escapamento de forma a aumentar o ruído contraria as normas e sujeita o condutor a multa."
   },
   {
     "id": 308,
@@ -4071,7 +4071,7 @@
       "Falta de respeito e de cidadania"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Molhar pedestres é desrespeito e também infração (art. 171 do CTB). Reduza ao passar por poças."
   },
   {
     "id": 309,
@@ -4084,7 +4084,7 @@
       "Andar em marcha reduzida e alta rotação"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Motor regulado, pneus calibrados e condução suave exigem menos combustível."
   },
   {
     "id": 310,
@@ -4097,7 +4097,7 @@
       "Diminuir o respeito entre os usuários"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "A cortesia diminui disputas e reações agressivas, que são causa de acidentes."
   },
   {
     "id": 311,
@@ -4110,7 +4110,7 @@
       "Informar apenas o nome das ruas"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "As placas de regulamentação impõem regras: seu descumprimento é infração."
   },
   {
     "id": 312,
@@ -4123,7 +4123,7 @@
       "Orientar o condutor sobre direções, locais, serviços e atrativos"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "As placas de indicação têm caráter informativo e ajudam o usuário a se localizar e encontrar serviços."
   },
   {
     "id": 313,
@@ -4149,7 +4149,7 @@
       "Equipamentos de segurança do veículo"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "São dispositivos fixados no pavimento que reforçam as marcas viárias e melhoram a visibilidade do traçado."
   },
   {
     "id": 315,
@@ -4162,7 +4162,7 @@
       "Demarcar apenas ciclofaixas"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "A cor amarela separa sentidos opostos e também marca restrições de estacionamento e parada."
   },
   {
     "id": 316,
@@ -4175,7 +4175,7 @@
       "Separar fluxos de mesmo sentido e indicar faixas de pedestres e linhas de retenção"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "O branco é usado para faixas de mesmo sentido, travessias, linhas de retenção, setas e legendas."
   },
   {
     "id": 317,
@@ -4188,7 +4188,7 @@
       "Gestos de agentes"
     ],
     "correta": 0,
-    "explicacao": ""
+    "explicacao": "Sinalização vertical é a das placas e painéis, fixados ao lado ou sobre a pista."
   },
   {
     "id": 318,
@@ -4201,7 +4201,7 @@
       "Apitos"
     ],
     "correta": 1,
-    "explicacao": ""
+    "explicacao": "Semáforos usam indicações luminosas para alternar o direito de passagem entre veículos e pedestres."
   },
   {
     "id": 319,
@@ -4214,7 +4214,7 @@
       "Placas de regulamentação de velocidade"
     ],
     "correta": 2,
-    "explicacao": ""
+    "explicacao": "São dispositivos portáteis ou provisórios usados para canalizar o tráfego e proteger obras e acidentes."
   },
   {
     "id": 320,
@@ -4227,6 +4227,6 @@
       "Informar o condutor sobre as condições da via em tempo real"
     ],
     "correta": 3,
-    "explicacao": ""
+    "explicacao": "Os painéis eletrônicos avisam sobre acidentes, obras, neblina e congestionamentos no momento em que acontecem."
   }
 ]
