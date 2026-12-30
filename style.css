@@ -334,4 +334,7 @@ button.alt:active { transform: scale(.995); }
   .temas { grid-template-columns: 1fr; }
   .stat { padding: 12px; }
   .stat strong { font-size: 1.35rem; }
+  /* as quatro abas cabem lado a lado: ícone em cima, nome embaixo */
+  .abas { gap: 4px; padding-left: 8px; padding-right: 8px; }
+  .tab { flex: 1; flex-direction: column; justify-content: center; gap: 2px; padding: 6px 2px; font-size: .78rem; border-radius: 14px; }
 }
