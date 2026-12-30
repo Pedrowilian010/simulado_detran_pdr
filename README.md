@@ -38,7 +38,7 @@ Depois de alterar o `questoes.json`, rode:
 node gerar.js
 ```
 
-e atualize a página.
+e atualize a página.6
 
 ## Limitações
 
