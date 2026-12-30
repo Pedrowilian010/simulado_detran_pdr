@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3a8c">
+  <title>Simulado Detran</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== LOGIN ===================== -->
+  <div id="login" class="login" hidden>
+    <div class="login-arte">
+      <div class="login-arte-txt">
+        <span class="selo-hero">Prova teórica da CNH</span>
+        <h2>Treine como na prova de verdade</h2>
+        <ul>
+          <li>Simulados de 30 questões com cronômetro de 1h30</li>
+          <li>Placas e sinalização com imagens</li>
+          <li>Histórico para acompanhar sua evolução</li>
+        </ul>
+      </div>
+      <div class="login-cena" data-cena></div>
+    </div>
+
+    <div class="login-lado">
+      <div class="login-card">
+        <div class="login-topo">
+          <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+            <polygon points="21,4 43,4 60,21 60,43 43,60 21,60 4,43 4,21" fill="#dc2626" stroke="#fff" stroke-width="3"/>
+            <text x="32" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="15" fill="#fff">PARE</text>
+          </svg>
+          <h2>Bem-vindo(a)</h2>
+          <p class="muted">Entre para salvar o seu histórico de resultados</p>
+        </div>
+
+        <div class="login-abas">
+          <button id="lg-tab-entrar" class="tab ativo" type="button">Entrar</button>
+          <button id="lg-tab-criar" class="tab" type="button">Criar conta</button>
+        </div>
+
+        <form id="form-entrar" novalidate>
+          <label>CPF
+            <input id="e-cpf" inputmode="numeric" autocomplete="username" placeholder="000.000.000-00" maxlength="14">
+          </label>
+          <label>Senha
+            <span class="campo-senha">
+              <input id="e-senha" type="password" autocomplete="current-password" placeholder="Sua senha">
+              <button type="button" class="ver" data-alvo="e-senha">Mostrar</button>
+            </span>
+          </label>
+          <label class="check"><input id="e-lembrar" type="checkbox" checked> Manter conectado neste navegador</label>
+          <p id="e-erro" class="erro" role="alert" hidden></p>
+          <button class="btn primario grande cheio" type="submit">Entrar</button>
+          <button id="btn-esqueci" class="link" type="button">Esqueci minha senha</button>
+        </form>
+
+        <form id="form-criar" novalidate hidden>
+          <label>Nome
+            <input id="c-nome" autocomplete="name" placeholder="Seu nome">
+          </label>
+          <label>CPF
+            <input id="c-cpf" inputmode="numeric" autocomplete="off" placeholder="000.000.000-00" maxlength="14">
+          </label>
+          <label>Senha
+            <span class="campo-senha">
+              <input id="c-senha" type="password" autocomplete="new-password" placeholder="Mínimo de 6 caracteres">
+              <button type="button" class="ver" data-alvo="c-senha">Mostrar</button>
+            </span>
+          </label>
+          <label>Confirmar senha
+            <input id="c-senha2" type="password" autocomplete="new-password" placeholder="Repita a senha">
+          </label>
+          <p id="c-erro" class="erro" role="alert" hidden></p>
+          <button class="btn primario grande cheio" type="submit">Criar conta</button>
+        </form>
+
+        <p class="aviso">
+          As contas ficam salvas somente neste navegador, neste computador. Nada é enviado para a internet,
+          e a senha é guardada de forma criptografada. Use uma senha que você não usa em outros lugares.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== TOPO ===================== -->
+  <header class="topbar">
+    <div class="topbar-in">
+      <div class="marca">
+        <svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true">
+          <polygon points="21,4 43,4 60,21 60,43 43,60 21,60 4,43 4,21" fill="#dc2626" stroke="#fff" stroke-width="3"/>
+          <text x="32" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="15" fill="#fff">PARE</text>
+        </svg>
+        <span class="marca-txt"><span class="marca-nome">Simulado <b>Detran</b></span><small>Prova teórica da CNH</small></span>
+      </div>
+      <div class="topbar-dir">
+        <span id="cronometro" class="cronometro" hidden></span>
+        <div id="usuario" class="usuario" hidden>
+          <span id="avatar" class="avatar" aria-hidden="true"></span>
+          <span id="nome-usuario"></span>
+          <button id="btn-sair" class="btn sm" type="button">Sair</button>
+        </div>
+      </div>
+    </div>
+    <nav class="abas" aria-label="Seções">
+      <button id="tab-inicio" class="tab ativo">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>Início
+      </button>
+      <button id="tab-lista" class="tab">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z M4 17a3 3 0 0 1 3-3h12"/></svg>Estudar
+      </button>
+      <button id="tab-simulado" class="tab">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z M9 14l2 2 4-4"/></svg>Simulado
+      </button>
+      <button id="tab-historico" class="tab">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10 M10 20V4 M16 20v-7 M22 20H2"/></svg>Resultados
+      </button>
+    </nav>
+    <div class="faixa-rua" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- ===================== INÍCIO ===================== -->
+    <section id="inicio">
+      <div class="hero">
+        <div class="hero-texto">
+          <span class="selo-hero">Prova teórica de habilitação</span>
+          <h2>Treine para a prova do <em>Detran</em> sem sair de casa</h2>
+          <p>Simulados com 30 questões sorteadas, cronômetro de 1h30 e correção na hora. Para passar, acerte 21 ou mais.</p>
+          <div class="hero-botoes">
+            <button id="btn-comecar" class="btn primario grande">Começar simulado</button>
+            <button id="btn-ver" class="btn grande">Estudar as questões</button>
+          </div>
+        </div>
+        <div class="hero-cena" data-cena></div>
+      </div>
+
+      <div class="numeros">
+        <div class="stat">
+          <span class="stat-ico az"><svg class="ico" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z M9 12h6 M9 16h4"/></svg></span>
+          <div><strong>30</strong><span>questões por prova</span></div>
+        </div>
+        <div class="stat">
+          <span class="stat-ico am"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2 M9 2h6"/></svg></span>
+          <div><strong>1h30</strong><span>de cronômetro</span></div>
+        </div>
+        <div class="stat">
+          <span class="stat-ico vd"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></span>
+          <div><strong>21</strong><span>acertos para passar</span></div>
+        </div>
+        <div class="stat">
+          <span class="stat-ico vm"><svg class="ico" viewBox="0 0 24 24"><path d="M8 3h8l5 5v8l-5 5H8l-5-5V8z"/></svg></span>
+          <div><strong id="total-banco">320</strong><span>questões no banco</span></div>
+        </div>
+      </div>
+
+      <div class="duas">
+        <div class="cnh" aria-label="Ilustração de uma carteira de habilitação">
+          <div class="cnh-topo"><span>Minha habilitação</span><small>ilustração</small></div>
+          <div class="cnh-corpo">
+            <div class="cnh-foto" aria-hidden="true">
+              <svg viewBox="0 0 48 56"><circle cx="24" cy="19" r="10" fill="#8fa4c4"/><path d="M4 56c0-13 9-22 20-22s20 9 20 22z" fill="#8fa4c4"/></svg>
+            </div>
+            <div class="cnh-dados">
+              <small>Candidato(a)</small>
+              <b id="cnh-nome">—</b>
+              <small>Categoria desejada</small>
+              <div class="cnh-cats"><span>A</span><span class="on">B</span><span>C</span><span>D</span><span>E</span></div>
+            </div>
+          </div>
+          <div class="cnh-rodape">
+            <div><strong id="cnh-provas">0</strong><small>provas feitas</small></div>
+            <div><strong id="cnh-aprov">0</strong><small>aprovações</small></div>
+            <div><strong id="cnh-melhor">—</strong><small>melhor nota</small></div>
+          </div>
+        </div>
+
+        <div class="dica">
+          <div class="dica-topo">
+            <span class="dica-ico"><svg class="ico" viewBox="0 0 24 24"><path d="M9 18h6 M10 21h4 M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></svg></span>
+            <b>Dica do dia</b>
+          </div>
+          <p id="dica-texto"></p>
+          <button id="btn-outra-dica" class="link" type="button">Ver outra dica</button>
+        </div>
+      </div>
+
+      <h3>O que cai na prova</h3>
+      <div class="temas">
+        <div class="tema cat-legislacao">
+          <span class="tema-ico"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v18 M6 21h12 M5 7h14 M5 7l-3 7a3 3 0 0 0 6 0z M19 7l-3 7a3 3 0 0 0 6 0z"/></svg></span>
+          <b>Legislação</b><small>CTB, infrações, documentos e penalidades</small>
+        </div>
+        <div class="tema cat-sinalizacao">
+          <span class="tema-ico"><svg class="ico" viewBox="0 0 24 24"><path d="M8 3h8l5 5v8l-5 5H8l-5-5V8z"/></svg></span>
+          <b>Sinalização</b><small>Placas, faixas, semáforos e gestos</small>
+        </div>
+        <div class="tema cat-direcao-defensiva">
+          <span class="tema-ico"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M9 12l2 2 4-4"/></svg></span>
+          <b>Direção defensiva</b><small>Prevenção de acidentes e condições adversas</small>
+        </div>
+        <div class="tema cat-primeiros-socorros">
+          <span class="tema-ico"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 7v10 M7 12h10"/></svg></span>
+          <b>Primeiros socorros</b><small>Como agir em acidentes com vítimas</small>
+        </div>
+        <div class="tema cat-mecanica">
+          <span class="tema-ico"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3 M12 19v3 M2 12h3 M19 12h3 M5 5l2 2 M17 17l2 2 M19 5l-2 2 M7 17l-2 2"/></svg></span>
+          <b>Mecânica básica</b><small>Motor, freios, pneus e painel</small>
+        </div>
+        <div class="tema cat-meio-ambiente-e-cidadania">
+          <span class="tema-ico"><svg class="ico" viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15 M5 19l8-8"/></svg></span>
+          <b>Meio ambiente e cidadania</b><small>Poluição, respeito e convivência</small>
+        </div>
+      </div>
+
+      <h3>Seu último resultado</h3>
+      <div id="ultimo-resultado"></div>
+    </section>
+
+    <!-- ===================== ESTUDAR ===================== -->
+    <section id="lista" hidden>
+      <div class="titulo-secao"><h2>Estudar as questões</h2><p class="muted">Navegue pelo banco, filtre por categoria e veja as respostas.</p></div>
+      <div class="filtros">
+        <select id="filtro-categoria"></select>
+        <input id="busca" type="search" placeholder="Buscar no enunciado...">
+        <label class="check-inline"><input id="mostrar-respostas" type="checkbox" checked> Mostrar respostas</label>
+      </div>
+      <p id="contagem" class="muted"></p>
+      <div id="questoes"></div>
+    </section>
+
+    <section id="simulado" hidden></section>
+    <section id="historico" hidden></section>
+  </main>
+
+  <footer class="rodape">
+    Material de estudo independente, sem vínculo com o Detran, o Contran ou qualquer órgão de trânsito.
+    As regras podem variar por estado: confirme no site do Detran do seu estado.
+  </footer>
+
+  <script src="cena.js"></script>
+  <script src="auth.js"></script>
+  <script src="questoes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
